@@ -12,7 +12,7 @@ sha256sums=('37d50726bbe34cef8e96bf190607e047110d7b9b461d29d5f09ae5b7e94ba8fb')
 
 build() {
   cd $pkgname-$pkgver
-  cargo build --frozen --release
+  cargo build --release
 }
 
 package() {
